@@ -1,0 +1,1 @@
+There is only on namespace to bring in and use and that is the `CoolCommandLine` namespace brought into the code by `using CoolCommandLine;`.
