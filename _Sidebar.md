@@ -1,5 +1,7 @@
 [[Wiki Home | Home]]
 
+[[How To | How To ]]
+
 [[Reference | Reference ]]
 
 [[Examples | Examples ]]
