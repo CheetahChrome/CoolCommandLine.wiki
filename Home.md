@@ -12,7 +12,7 @@ Most of the command line processors required one to create a separate class inst
 
 - To be able to execute specific *silo* type individual operations based on the options the project specified.  
 
-- Using Inversion of Control and Dependency Injection to remove dependencies of an application. 
+- Using Inversion of Control and Dependency Injection to allow for specific tailor made operations of the application being developed. 
 
 - To make the system more decoupled, maintainable, consistent, end code readable, and most important quickly learnable to any developer.
 
