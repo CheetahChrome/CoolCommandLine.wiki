@@ -17,3 +17,5 @@ Most of the command line processors required one to create a separate class inst
 - To make the system more decoupled, maintainable, consistent, end code readable, and most important quickly learnable to any developer.
 
 - Turnkey; out of the box runnable to minimize ramp up time for small projects.
+
+- To have a *catchy* name which could be remembered or divined months or years later to be used again. 
