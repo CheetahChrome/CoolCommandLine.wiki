@@ -4,7 +4,7 @@
 
 The idea for this began when I could not find suitable, turnkey out of the box command line processors which could be **easily added** and **quickly used** by any project by just installing via Nuget. A majority of my command line needs were small executables which did not lend themselves to a big learning curve or implementation. Also I wanted the tool to support validation and execution of operations to be allowed by implanting a Inversion of Control fashion paradigm already baked in.
 
-Most of the command line processors required one to create a separate class instance to be married with the processor. The problems arose when trying to figure out if something could be done using the library. The learning ramp up phase was difficult and made almost impossible when the project's information pages had little to no information. 
+Most of the command line processors required one to create a separate class instance to be married with the processor. The problems arose when trying to figure out if something could be done using the library. Sadly the learning ramp up phase was hampered and made almost impossible when the project's information pages/wiki had little to no information to be found!
 
 ## Goals
 
