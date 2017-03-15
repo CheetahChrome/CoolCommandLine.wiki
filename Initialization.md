@@ -6,7 +6,7 @@ There a two ways to initialize. Keep in mind that there is no overloaded constru
     ...
     clm.Execute( ... );
 
-Also one start it without assigning it to a local variable and then can *chain* the commands as such:
+Also one can start it without assigning it to a local variable and then can *chain* the commands as such:
     
     (new CommandLineManager()).AddOption( ... )
                               ...
