@@ -1,4 +1,4 @@
-`DisplayTitleAndVersion(string title= "", string afterTitle = "")` gets the calling assembly and reflects the title and version to display whenever the program runs. The output when called with no passed in arguments for a version 1 of a program with a title such as "MyProgram by Acme" would like this:
+`DisplayTitleAndVersion(string title= "", string afterVersion = "")` gets the calling assembly and reflects the title and version to display whenever the program runs. The output when called with no passed in arguments for a version 1 of a program with a title such as "MyProgram by Acme" would like this:
 
 > MyProgram by Acme (1.0.0.0)
 
