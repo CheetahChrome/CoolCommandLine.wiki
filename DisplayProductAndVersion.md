@@ -1,4 +1,4 @@
-`DisplayProductAndVersion(string product = "", string afterTitle = "")` gets the calling assembly and reflects the product and version to display whenever the program runs. The output when called with no passed in arguments for a version 1 of "MyProgram" would like this:
+`DisplayProductAndVersion(string product = "", string afterVersion = "")` gets the calling assembly and reflects the product and version to display whenever the program runs. The output when called with no passed in arguments for a version 1 of "MyProgram" would like this:
 
 > MyProgram (1.0.0.0)
 
