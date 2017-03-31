@@ -1,0 +1,1 @@
+`DisplayAfterDescription(Action<CommandLineManager> postDescription)` allows a user to provide an operation which usually writes to the screen after the description is written. This method only gets executed when there is a no-op operation and `DisplayDescriptionOnNoOperation` has been called.
