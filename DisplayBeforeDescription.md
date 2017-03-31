@@ -1,0 +1,1 @@
+`DisplayBeforeDescription(Action<CommandLineManager> preDescription)` allows a user to provide an operation which usually writes to the screen before the description is written. This method only gets executed when there is a no-op operation and `DisplayDescriptionOnNoOperation` has been called.
