@@ -1,6 +1,6 @@
 ### Basic 
 
-An operation is to be done if the sole data (with no option) received on the command line is a valid directory and to be able to validate and execute an operation if valid.
+A single operation is to be done that does not require data. No title or description will be provided if '-L' is not supplied.
 
 ```C#
 #using CoolCommandLine;
@@ -12,4 +12,13 @@ static void Main(string[] args)
                     .AddOption("L, List", "List the data.", (clm)=> Console.WriteLine($"Listing operation returned {clm.L} "))
                     .Execute(args);
 }
+```
+
+### Basic With Titles and Descriptions
+
+```
+  // Look for the "-L" on the command line with data and if found simulate an action by writing the event out to the console. 
+  CommandLineManager.Instantiation()
+                    .AddOptionRequiresData("L, List", "List the data.", (clm)=> Console.WriteLine($"Listing operation returned {clm.L} "))
+                    .Execute(args);
 ```
