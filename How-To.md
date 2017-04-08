@@ -14,7 +14,7 @@ static void Main(string[] args)
 }
 ```
 
-### Basic With Titles and Descriptions
+### Basic Option That Needs Data
 
 ```
   // Look for the "-L" on the command line with data and if found simulate an action by writing the event out to the console. 
